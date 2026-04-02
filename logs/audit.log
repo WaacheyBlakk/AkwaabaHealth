@@ -1,0 +1,1 @@
+[2026-04-02 03:34:44,931] INFO akwaaba.audit user=12345 method=POST path=/admin/login/ status=302 ip=127.0.0.1

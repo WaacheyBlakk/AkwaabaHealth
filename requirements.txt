@@ -1,0 +1,53 @@
+# Python 3.11+ required
+#Core Framework
+Django==5.0.4
+djangorestframework==3.15.1
+
+#Authentication & JWT
+djangorestframework-simplejwt==5.3.1        # JWT access/refresh tokens + blacklisting
+pyotp==2.9.0                                # TOTP MFA (6-digit authenticator codes)
+
+#Database
+psycopg2-binary==2.9.9                      # PostgreSQL adapter
+
+#Caching & Task Queue
+celery==5.3.6                               # Async task queue
+redis==5.0.3                                # Redis client (used by Celery + cache)
+django-redis==5.4.0                         # Redis as Django cache backend
+django-celery-beat==2.6.0                   # Celery beat scheduler (database-backed)
+django-celery-results==2.5.1               # Store Celery task results in DB
+
+#Security & Rate Limiting
+django-axes==6.4.0                          # Brute-force login protection
+django-ratelimit==4.1.0                     # Extra rate limiting decorator support
+cryptography==42.0.5                        # Cryptographic utilities (token signing etc.)
+
+#Environment & Configuration
+django-environ==0.11.2                      # Read .env files into settings
+
+#CORS
+django-cors-headers==4.3.1                  # Cross-Origin Resource Sharing headers
+
+# Filtering & Search
+django-filter==24.1                         # DRF filterset support
+
+#File Storage
+Pillow==10.3.0                              # Image processing (patient/staff photos)
+boto3==1.34.69                              # AWS S3 SDK (optional: cloud file storage)
+django-storages==1.14.2                     # S3/cloud storage backend for Django
+
+#Monitoring & Error Tracking 
+sentry-sdk==1.45.0                          # Production error monitoring (optional)
+
+#Production Server
+gunicorn==21.2.0                            # WSGI production server
+
+#Testing
+pytest==8.1.1                               # Test runner
+pytest-django==4.8.0                        # Django integration for pytest
+pytest-cov==5.0.0                           # Code coverage reporting
+factory-boy==3.3.0                          # Test data factories
+
+#Development Utilities
+# django-debug-toolbar==4.3.0
+# ipython==8.24.0
