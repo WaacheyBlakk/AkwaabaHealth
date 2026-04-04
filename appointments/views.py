@@ -39,9 +39,12 @@ class AppointmentListSerializer(serializers.ModelSerializer):
 
 
 class AppointmentCreateSerializer(serializers.ModelSerializer):
+    appointment_id = serializers.CharField(read_only=True)
+
     class Meta:
         model = Appointment
         fields = [
+            "appointment_id",
             "patient", "doctor", "department", "appointment_date",
             "appointment_time", "appointment_type", "use_nhis",
             "payment_required", "reason_for_visit", "clinical_notes",

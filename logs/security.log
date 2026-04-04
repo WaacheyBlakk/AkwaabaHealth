@@ -1,0 +1,788 @@
+[2026-04-04 14:40:01,746] ERROR akwaaba.security Audit log failure
+Traceback (most recent call last):
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+sqlite3.IntegrityError: NOT NULL constraint failed: audit_logs.department
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Hp-i3\Documents\myworld\akwaabaHealth\accounts\utils.py", line 46, in log_audit
+    AuditLog.objects.create(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        actor=actor,
+        ^^^^^^^^^^^^
+    ...<10 lines>...
+        extra_data=extra_data or {},
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\query.py", line 669, in create
+    obj.save(force_insert=True, using=self.db)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\akwaabaHealth\accounts\models.py", line 290, in save
+    super().save(*args, **kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\base.py", line 874, in save
+    self.save_base(
+    ~~~~~~~~~~~~~~^
+        using=using,
+        ^^^^^^^^^^^^
+    ...<2 lines>...
+        update_fields=update_fields,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\base.py", line 966, in save_base
+    updated = self._save_table(
+        raw,
+    ...<4 lines>...
+        update_fields,
+    )
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\base.py", line 1169, in _save_table
+    results = self._do_insert(
+        cls._base_manager, using, insert_fields, returning_fields, raw
+    )
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\base.py", line 1220, in _do_insert
+    return manager._insert(
+           ~~~~~~~~~~~~~~~^
+        [self],
+        ^^^^^^^
+    ...<3 lines>...
+        raw=raw,
+        ^^^^^^^^
+    )
+    ^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\query.py", line 1918, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\sql\compiler.py", line 1925, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+django.db.utils.IntegrityError: NOT NULL constraint failed: audit_logs.department
+[2026-04-04 14:40:04,865] WARNING akwaaba.security Failed login | staff_id=TEST.USER | ip=127.0.0.1
+[2026-04-04 14:40:04,867] ERROR akwaaba.security Audit log failure
+Traceback (most recent call last):
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+sqlite3.IntegrityError: NOT NULL constraint failed: audit_logs.department
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Hp-i3\Documents\myworld\akwaabaHealth\accounts\utils.py", line 46, in log_audit
+    AuditLog.objects.create(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        actor=actor,
+        ^^^^^^^^^^^^
+    ...<10 lines>...
+        extra_data=extra_data or {},
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\query.py", line 669, in create
+    obj.save(force_insert=True, using=self.db)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\akwaabaHealth\accounts\models.py", line 290, in save
+    super().save(*args, **kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\base.py", line 874, in save
+    self.save_base(
+    ~~~~~~~~~~~~~~^
+        using=using,
+        ^^^^^^^^^^^^
+    ...<2 lines>...
+        update_fields=update_fields,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\base.py", line 966, in save_base
+    updated = self._save_table(
+        raw,
+    ...<4 lines>...
+        update_fields,
+    )
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\base.py", line 1169, in _save_table
+    results = self._do_insert(
+        cls._base_manager, using, insert_fields, returning_fields, raw
+    )
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\base.py", line 1220, in _do_insert
+    return manager._insert(
+           ~~~~~~~~~~~~~~~^
+        [self],
+        ^^^^^^^
+    ...<3 lines>...
+        raw=raw,
+        ^^^^^^^^
+    )
+    ^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\query.py", line 1918, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\sql\compiler.py", line 1925, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+django.db.utils.IntegrityError: NOT NULL constraint failed: audit_logs.department
+[2026-04-04 14:40:05,628] WARNING akwaaba.security Failed login | staff_id=UNKNOWN.USER | ip=127.0.0.1
+[2026-04-04 14:40:05,638] WARNING akwaaba.security API error 401 | user=anon | view=PatientViewSet | detail={'detail': ErrorDetail(string='Authentication credentials were not provided.', code='not_authenticated')}
+[2026-04-04 14:40:07,134] ERROR akwaaba.security Audit log failure
+Traceback (most recent call last):
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+sqlite3.IntegrityError: NOT NULL constraint failed: audit_logs.department
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Hp-i3\Documents\myworld\akwaabaHealth\accounts\utils.py", line 46, in log_audit
+    AuditLog.objects.create(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        actor=actor,
+        ^^^^^^^^^^^^
+    ...<10 lines>...
+        extra_data=extra_data or {},
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\query.py", line 669, in create
+    obj.save(force_insert=True, using=self.db)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\akwaabaHealth\accounts\models.py", line 290, in save
+    super().save(*args, **kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\base.py", line 874, in save
+    self.save_base(
+    ~~~~~~~~~~~~~~^
+        using=using,
+        ^^^^^^^^^^^^
+    ...<2 lines>...
+        update_fields=update_fields,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\base.py", line 966, in save_base
+    updated = self._save_table(
+        raw,
+    ...<4 lines>...
+        update_fields,
+    )
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\base.py", line 1169, in _save_table
+    results = self._do_insert(
+        cls._base_manager, using, insert_fields, returning_fields, raw
+    )
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\base.py", line 1220, in _do_insert
+    return manager._insert(
+           ~~~~~~~~~~~~~~~^
+        [self],
+        ^^^^^^^
+    ...<3 lines>...
+        raw=raw,
+        ^^^^^^^^
+    )
+    ^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\query.py", line 1918, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\sql\compiler.py", line 1925, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+django.db.utils.IntegrityError: NOT NULL constraint failed: audit_logs.department
+[2026-04-04 14:40:08,995] WARNING akwaaba.security Failed login | staff_id=TEST.USER | ip=127.0.0.1
+[2026-04-04 14:40:08,996] ERROR akwaaba.security Audit log failure
+Traceback (most recent call last):
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+sqlite3.IntegrityError: NOT NULL constraint failed: audit_logs.department
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Hp-i3\Documents\myworld\akwaabaHealth\accounts\utils.py", line 46, in log_audit
+    AuditLog.objects.create(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        actor=actor,
+        ^^^^^^^^^^^^
+    ...<10 lines>...
+        extra_data=extra_data or {},
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\query.py", line 669, in create
+    obj.save(force_insert=True, using=self.db)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\akwaabaHealth\accounts\models.py", line 290, in save
+    super().save(*args, **kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\base.py", line 874, in save
+    self.save_base(
+    ~~~~~~~~~~~~~~^
+        using=using,
+        ^^^^^^^^^^^^
+    ...<2 lines>...
+        update_fields=update_fields,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\base.py", line 966, in save_base
+    updated = self._save_table(
+        raw,
+    ...<4 lines>...
+        update_fields,
+    )
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\base.py", line 1169, in _save_table
+    results = self._do_insert(
+        cls._base_manager, using, insert_fields, returning_fields, raw
+    )
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\base.py", line 1220, in _do_insert
+    return manager._insert(
+           ~~~~~~~~~~~~~~~^
+        [self],
+        ^^^^^^^
+    ...<3 lines>...
+        raw=raw,
+        ^^^^^^^^
+    )
+    ^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\query.py", line 1918, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\sql\compiler.py", line 1925, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+django.db.utils.IntegrityError: NOT NULL constraint failed: audit_logs.department
+[2026-04-04 14:40:10,520] ERROR akwaaba.security Audit log failure
+Traceback (most recent call last):
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+sqlite3.IntegrityError: NOT NULL constraint failed: audit_logs.department
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Hp-i3\Documents\myworld\akwaabaHealth\accounts\utils.py", line 46, in log_audit
+    AuditLog.objects.create(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        actor=actor,
+        ^^^^^^^^^^^^
+    ...<10 lines>...
+        extra_data=extra_data or {},
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\query.py", line 669, in create
+    obj.save(force_insert=True, using=self.db)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\akwaabaHealth\accounts\models.py", line 290, in save
+    super().save(*args, **kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\base.py", line 874, in save
+    self.save_base(
+    ~~~~~~~~~~~~~~^
+        using=using,
+        ^^^^^^^^^^^^
+    ...<2 lines>...
+        update_fields=update_fields,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\base.py", line 966, in save_base
+    updated = self._save_table(
+        raw,
+    ...<4 lines>...
+        update_fields,
+    )
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\base.py", line 1169, in _save_table
+    results = self._do_insert(
+        cls._base_manager, using, insert_fields, returning_fields, raw
+    )
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\base.py", line 1220, in _do_insert
+    return manager._insert(
+           ~~~~~~~~~~~~~~~^
+        [self],
+        ^^^^^^^
+    ...<3 lines>...
+        raw=raw,
+        ^^^^^^^^
+    )
+    ^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\query.py", line 1918, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\sql\compiler.py", line 1925, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+django.db.utils.IntegrityError: NOT NULL constraint failed: audit_logs.department
+[2026-04-04 14:40:11,934] ERROR akwaaba.security Audit log failure
+Traceback (most recent call last):
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+sqlite3.IntegrityError: NOT NULL constraint failed: audit_logs.department
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Hp-i3\Documents\myworld\akwaabaHealth\accounts\utils.py", line 46, in log_audit
+    AuditLog.objects.create(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        actor=actor,
+        ^^^^^^^^^^^^
+    ...<10 lines>...
+        extra_data=extra_data or {},
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\query.py", line 669, in create
+    obj.save(force_insert=True, using=self.db)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\akwaabaHealth\accounts\models.py", line 290, in save
+    super().save(*args, **kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\base.py", line 874, in save
+    self.save_base(
+    ~~~~~~~~~~~~~~^
+        using=using,
+        ^^^^^^^^^^^^
+    ...<2 lines>...
+        update_fields=update_fields,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\base.py", line 966, in save_base
+    updated = self._save_table(
+        raw,
+    ...<4 lines>...
+        update_fields,
+    )
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\base.py", line 1169, in _save_table
+    results = self._do_insert(
+        cls._base_manager, using, insert_fields, returning_fields, raw
+    )
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\base.py", line 1220, in _do_insert
+    return manager._insert(
+           ~~~~~~~~~~~~~~~^
+        [self],
+        ^^^^^^^
+    ...<3 lines>...
+        raw=raw,
+        ^^^^^^^^
+    )
+    ^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\query.py", line 1918, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\sql\compiler.py", line 1925, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+django.db.utils.IntegrityError: NOT NULL constraint failed: audit_logs.department
+[2026-04-04 14:40:16,186] ERROR akwaaba.security Audit log failure
+Traceback (most recent call last):
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+sqlite3.IntegrityError: NOT NULL constraint failed: audit_logs.department
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Hp-i3\Documents\myworld\akwaabaHealth\accounts\utils.py", line 46, in log_audit
+    AuditLog.objects.create(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        actor=actor,
+        ^^^^^^^^^^^^
+    ...<10 lines>...
+        extra_data=extra_data or {},
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\query.py", line 669, in create
+    obj.save(force_insert=True, using=self.db)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\akwaabaHealth\accounts\models.py", line 290, in save
+    super().save(*args, **kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\base.py", line 874, in save
+    self.save_base(
+    ~~~~~~~~~~~~~~^
+        using=using,
+        ^^^^^^^^^^^^
+    ...<2 lines>...
+        update_fields=update_fields,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\base.py", line 966, in save_base
+    updated = self._save_table(
+        raw,
+    ...<4 lines>...
+        update_fields,
+    )
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\base.py", line 1169, in _save_table
+    results = self._do_insert(
+        cls._base_manager, using, insert_fields, returning_fields, raw
+    )
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\base.py", line 1220, in _do_insert
+    return manager._insert(
+           ~~~~~~~~~~~~~~~^
+        [self],
+        ^^^^^^^
+    ...<3 lines>...
+        raw=raw,
+        ^^^^^^^^
+    )
+    ^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\query.py", line 1918, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\sql\compiler.py", line 1925, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+django.db.utils.IntegrityError: NOT NULL constraint failed: audit_logs.department
+[2026-04-04 14:40:18,441] WARNING akwaaba.security API error 400 | user=K.MENSAH | view=AppointmentViewSet | detail={'non_field_errors': [ErrorDetail(string='Appointment date cannot be in the past.', code='invalid')]}
+[2026-04-04 14:40:19,935] ERROR akwaaba.security Audit log failure
+Traceback (most recent call last):
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+sqlite3.IntegrityError: NOT NULL constraint failed: audit_logs.department
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Hp-i3\Documents\myworld\akwaabaHealth\accounts\utils.py", line 46, in log_audit
+    AuditLog.objects.create(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        actor=actor,
+        ^^^^^^^^^^^^
+    ...<10 lines>...
+        extra_data=extra_data or {},
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\query.py", line 669, in create
+    obj.save(force_insert=True, using=self.db)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\akwaabaHealth\accounts\models.py", line 290, in save
+    super().save(*args, **kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\base.py", line 874, in save
+    self.save_base(
+    ~~~~~~~~~~~~~~^
+        using=using,
+        ^^^^^^^^^^^^
+    ...<2 lines>...
+        update_fields=update_fields,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\base.py", line 966, in save_base
+    updated = self._save_table(
+        raw,
+    ...<4 lines>...
+        update_fields,
+    )
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\base.py", line 1169, in _save_table
+    results = self._do_insert(
+        cls._base_manager, using, insert_fields, returning_fields, raw
+    )
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\base.py", line 1220, in _do_insert
+    return manager._insert(
+           ~~~~~~~~~~~~~~~^
+        [self],
+        ^^^^^^^
+    ...<3 lines>...
+        raw=raw,
+        ^^^^^^^^
+    )
+    ^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\query.py", line 1918, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\models\sql\compiler.py", line 1925, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Hp-i3\Documents\myworld\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+django.db.utils.IntegrityError: NOT NULL constraint failed: audit_logs.department
+[2026-04-04 14:40:20,336] WARNING akwaaba.security API error 429 | user=anon | view=StaffLoginView | detail={'detail': ErrorDetail(string='Request was throttled. Expected available in 41 seconds.', code='throttled')}
+[2026-04-04 14:40:20,337] WARNING akwaaba.security API error 429 | user=anon | view=StaffLoginView | detail={'detail': ErrorDetail(string='Request was throttled. Expected available in 41 seconds.', code='throttled')}
+[2026-04-04 14:40:20,338] WARNING akwaaba.security API error 429 | user=anon | view=StaffLoginView | detail={'detail': ErrorDetail(string='Request was throttled. Expected available in 41 seconds.', code='throttled')}
+[2026-04-04 14:40:20,339] WARNING akwaaba.security API error 429 | user=anon | view=StaffLoginView | detail={'detail': ErrorDetail(string='Request was throttled. Expected available in 41 seconds.', code='throttled')}
+[2026-04-04 14:40:20,339] WARNING akwaaba.security API error 429 | user=anon | view=StaffLoginView | detail={'detail': ErrorDetail(string='Request was throttled. Expected available in 41 seconds.', code='throttled')}
+[2026-04-04 14:40:20,340] WARNING akwaaba.security API error 429 | user=anon | view=StaffLoginView | detail={'detail': ErrorDetail(string='Request was throttled. Expected available in 41 seconds.', code='throttled')}
+[2026-04-04 14:40:20,341] WARNING akwaaba.security API error 429 | user=anon | view=StaffLoginView | detail={'detail': ErrorDetail(string='Request was throttled. Expected available in 41 seconds.', code='throttled')}
+[2026-04-04 14:40:20,350] WARNING akwaaba.security API error 401 | user=anon | view=StaffViewSet | detail={'detail': ErrorDetail(string='Authentication credentials were not provided.', code='not_authenticated')}
+[2026-04-04 15:20:00,208] WARNING akwaaba.security Failed login | staff_id=TEST.USER | ip=127.0.0.1
+[2026-04-04 15:20:00,953] WARNING akwaaba.security Failed login | staff_id=UNKNOWN.USER | ip=127.0.0.1
+[2026-04-04 15:20:00,961] WARNING akwaaba.security API error 401 | user=anon | view=PatientViewSet | detail={'detail': ErrorDetail(string='Authentication credentials were not provided.', code='not_authenticated')}
+[2026-04-04 15:20:04,012] WARNING akwaaba.security Failed login | staff_id=TEST.USER | ip=127.0.0.1
+[2026-04-04 15:20:12,689] WARNING akwaaba.security API error 400 | user=K.MENSAH | view=AppointmentViewSet | detail={'non_field_errors': [ErrorDetail(string='Appointment date cannot be in the past.', code='invalid')]}
+[2026-04-04 15:20:14,192] WARNING akwaaba.security API error 429 | user=anon | view=StaffLoginView | detail={'detail': ErrorDetail(string='Request was throttled. Expected available in 44 seconds.', code='throttled')}
+[2026-04-04 15:20:14,194] WARNING akwaaba.security API error 429 | user=anon | view=StaffLoginView | detail={'detail': ErrorDetail(string='Request was throttled. Expected available in 44 seconds.', code='throttled')}
+[2026-04-04 15:20:14,195] WARNING akwaaba.security API error 429 | user=anon | view=StaffLoginView | detail={'detail': ErrorDetail(string='Request was throttled. Expected available in 44 seconds.', code='throttled')}
+[2026-04-04 15:20:14,196] WARNING akwaaba.security API error 429 | user=anon | view=StaffLoginView | detail={'detail': ErrorDetail(string='Request was throttled. Expected available in 44 seconds.', code='throttled')}
+[2026-04-04 15:20:14,197] WARNING akwaaba.security API error 429 | user=anon | view=StaffLoginView | detail={'detail': ErrorDetail(string='Request was throttled. Expected available in 44 seconds.', code='throttled')}
+[2026-04-04 15:20:14,198] WARNING akwaaba.security API error 429 | user=anon | view=StaffLoginView | detail={'detail': ErrorDetail(string='Request was throttled. Expected available in 44 seconds.', code='throttled')}
+[2026-04-04 15:20:14,198] WARNING akwaaba.security API error 429 | user=anon | view=StaffLoginView | detail={'detail': ErrorDetail(string='Request was throttled. Expected available in 44 seconds.', code='throttled')}
+[2026-04-04 15:20:14,208] WARNING akwaaba.security API error 401 | user=anon | view=StaffViewSet | detail={'detail': ErrorDetail(string='Authentication credentials were not provided.', code='not_authenticated')}
+[2026-04-04 16:10:06,896] WARNING akwaaba.security Failed login | staff_id=TEST.USER | ip=127.0.0.1
+[2026-04-04 16:10:07,649] WARNING akwaaba.security Failed login | staff_id=UNKNOWN.USER | ip=127.0.0.1
+[2026-04-04 16:10:07,657] WARNING akwaaba.security API error 401 | user=anon | view=PatientViewSet | detail={'detail': ErrorDetail(string='Authentication credentials were not provided.', code='not_authenticated')}
+[2026-04-04 16:10:10,664] WARNING akwaaba.security Failed login | staff_id=TEST.USER | ip=127.0.0.1
+[2026-04-04 16:10:19,723] WARNING akwaaba.security API error 400 | user=K.MENSAH | view=AppointmentViewSet | detail={'non_field_errors': [ErrorDetail(string='Appointment date cannot be in the past.', code='invalid')]}
+[2026-04-04 16:10:21,260] WARNING akwaaba.security API error 429 | user=anon | view=StaffLoginView | detail={'detail': ErrorDetail(string='Request was throttled. Expected available in 44 seconds.', code='throttled')}
+[2026-04-04 16:10:21,261] WARNING akwaaba.security API error 429 | user=anon | view=StaffLoginView | detail={'detail': ErrorDetail(string='Request was throttled. Expected available in 44 seconds.', code='throttled')}
+[2026-04-04 16:10:21,261] WARNING akwaaba.security API error 429 | user=anon | view=StaffLoginView | detail={'detail': ErrorDetail(string='Request was throttled. Expected available in 44 seconds.', code='throttled')}
+[2026-04-04 16:10:21,262] WARNING akwaaba.security API error 429 | user=anon | view=StaffLoginView | detail={'detail': ErrorDetail(string='Request was throttled. Expected available in 44 seconds.', code='throttled')}
+[2026-04-04 16:10:21,263] WARNING akwaaba.security API error 429 | user=anon | view=StaffLoginView | detail={'detail': ErrorDetail(string='Request was throttled. Expected available in 44 seconds.', code='throttled')}
+[2026-04-04 16:10:21,263] WARNING akwaaba.security API error 429 | user=anon | view=StaffLoginView | detail={'detail': ErrorDetail(string='Request was throttled. Expected available in 44 seconds.', code='throttled')}
+[2026-04-04 16:10:21,264] WARNING akwaaba.security API error 429 | user=anon | view=StaffLoginView | detail={'detail': ErrorDetail(string='Request was throttled. Expected available in 44 seconds.', code='throttled')}
+[2026-04-04 16:10:21,276] WARNING akwaaba.security API error 401 | user=anon | view=StaffViewSet | detail={'detail': ErrorDetail(string='Authentication credentials were not provided.', code='not_authenticated')}
+[2026-04-04 17:12:39,196] WARNING akwaaba.security Failed login | staff_id=TEST.USER | ip=127.0.0.1
+[2026-04-04 17:12:39,972] WARNING akwaaba.security Failed login | staff_id=UNKNOWN.USER | ip=127.0.0.1
+[2026-04-04 17:12:39,989] WARNING akwaaba.security API error 401 | user=anon | view=PatientViewSet | detail={'detail': ErrorDetail(string='Authentication credentials were not provided.', code='not_authenticated')}
+[2026-04-04 17:12:42,274] WARNING akwaaba.security Inactive account login attempt | staff_id=TEST.USER | ip=127.0.0.1
+[2026-04-04 17:12:50,568] WARNING akwaaba.security API error 400 | user=K.MENSAH | view=AppointmentViewSet | detail={'non_field_errors': [ErrorDetail(string='Appointment date cannot be in the past.', code='invalid')]}
+[2026-04-04 17:12:52,094] WARNING akwaaba.security API error 429 | user=anon | view=StaffLoginView | detail={'detail': ErrorDetail(string='Request was throttled. Expected available in 45 seconds.', code='throttled')}
+[2026-04-04 17:12:52,096] WARNING akwaaba.security API error 429 | user=anon | view=StaffLoginView | detail={'detail': ErrorDetail(string='Request was throttled. Expected available in 45 seconds.', code='throttled')}
+[2026-04-04 17:12:52,097] WARNING akwaaba.security API error 429 | user=anon | view=StaffLoginView | detail={'detail': ErrorDetail(string='Request was throttled. Expected available in 45 seconds.', code='throttled')}
+[2026-04-04 17:12:52,098] WARNING akwaaba.security API error 429 | user=anon | view=StaffLoginView | detail={'detail': ErrorDetail(string='Request was throttled. Expected available in 45 seconds.', code='throttled')}
+[2026-04-04 17:12:52,099] WARNING akwaaba.security API error 429 | user=anon | view=StaffLoginView | detail={'detail': ErrorDetail(string='Request was throttled. Expected available in 45 seconds.', code='throttled')}
+[2026-04-04 17:12:52,100] WARNING akwaaba.security API error 429 | user=anon | view=StaffLoginView | detail={'detail': ErrorDetail(string='Request was throttled. Expected available in 45 seconds.', code='throttled')}
+[2026-04-04 17:12:52,101] WARNING akwaaba.security API error 429 | user=anon | view=StaffLoginView | detail={'detail': ErrorDetail(string='Request was throttled. Expected available in 45 seconds.', code='throttled')}
+[2026-04-04 17:12:52,111] WARNING akwaaba.security API error 401 | user=anon | view=StaffViewSet | detail={'detail': ErrorDetail(string='Authentication credentials were not provided.', code='not_authenticated')}

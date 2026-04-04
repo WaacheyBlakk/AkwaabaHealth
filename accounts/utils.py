@@ -51,7 +51,7 @@ def log_audit(
             resource_type=resource_type,
             resource_id=str(resource_id) if resource_id else "",
             region=getattr(actor, "region", "") if actor else "",
-            department=getattr(actor, "department", "") if actor else "",
+            department=getattr(actor, "department", None) if actor else None,
             user_agent=(request.META.get("HTTP_USER_AGENT", "")[:500] if request else ""),
             patient_id=patient_id,
             patient_name=patient_name,

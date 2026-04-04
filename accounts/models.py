@@ -262,7 +262,7 @@ class AuditLog(models.Model):
     user_agent = models.TextField(blank=True)
 
     region = models.CharField(max_length=30, choices=GHANA_REGIONS, blank=True)
-    department = models.CharField(max_length=50, blank=True)
+    department = models.CharField(max_length=50, blank=True, null=True)
 
     extra_data = models.JSONField(default=dict, blank=True)
 

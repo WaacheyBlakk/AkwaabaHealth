@@ -1,1 +1,12 @@
 [2026-04-02 03:34:44,931] INFO akwaaba.audit user=12345 method=POST path=/admin/login/ status=302 ip=127.0.0.1
+[2026-04-04 14:40:16,190] INFO akwaaba.audit user=K.MENSAH method=POST path=/api/v1/appointments/ status=201 ip=127.0.0.1
+[2026-04-04 15:20:05,757] INFO akwaaba.audit user=K.MENSAH method=POST path=/api/v1/patients/ status=201 ip=127.0.0.1
+[2026-04-04 15:20:06,532] INFO akwaaba.audit user=K.MENSAH method=POST path=/api/v1/patients/ status=201 ip=127.0.0.1
+[2026-04-04 15:20:10,298] INFO akwaaba.audit user=K.MENSAH method=POST path=/api/v1/appointments/ status=201 ip=127.0.0.1
+[2026-04-04 15:20:14,185] INFO akwaaba.audit user=K.MENSAH method=POST path=/api/v1/billing/invoices/ status=201 ip=127.0.0.1
+[2026-04-04 16:10:17,492] INFO akwaaba.audit user=K.MENSAH method=POST path=/api/v1/appointments/ status=201 ip=127.0.0.1
+[2026-04-04 16:10:21,254] INFO akwaaba.audit user=K.MENSAH method=POST path=/api/v1/billing/invoices/ status=201 ip=127.0.0.1
+[2026-04-04 17:12:43,787] INFO akwaaba.audit user=K.MENSAH method=POST path=/api/v1/patients/ status=201 ip=127.0.0.1
+[2026-04-04 17:12:44,552] INFO akwaaba.audit user=K.MENSAH method=POST path=/api/v1/patients/ status=201 ip=127.0.0.1
+[2026-04-04 17:12:48,331] INFO akwaaba.audit user=K.MENSAH method=POST path=/api/v1/appointments/ status=201 ip=127.0.0.1
+[2026-04-04 17:12:52,087] INFO akwaaba.audit user=K.MENSAH method=POST path=/api/v1/billing/invoices/ status=201 ip=127.0.0.1

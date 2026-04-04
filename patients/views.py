@@ -74,10 +74,34 @@ class PatientDetailSerializer(serializers.ModelSerializer):
 
 class PatientCreateUpdateSerializer(serializers.ModelSerializer):
     emergency_contact = EmergencyContactSerializer(required=False)
-
+    patient_id = serializers.CharField(read_only=True)
     class Meta:
         model = Patient
-        exclude = ["patient_id", "created_at", "updated_at", "registered_by"]
+        fields = [
+            "id",
+            "patient_id",
+            "full_name",
+            "date_of_birth",
+            "gender",
+            "blood_group",
+            "marital_status",
+            "religion",
+            "occupation",
+            "nationality",
+            "phone",
+            "email",
+            "residential_address",
+            "ghana_digital_address",
+            "region",
+            "nhis_number",
+            "nhis_verified",
+            "nhis_expiry_date",
+            "status",
+            "admission_type",
+            "id_document",
+            "emergency_contact",
+        ]
+        read_only_fields = ["id", "patient_id"]
 
     def validate_phone(self, value):
         cleaned = value.replace(" ", "").replace("-", "")
